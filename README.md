@@ -63,15 +63,6 @@
    docker compose exec db psql -U corporate_is -d corporate_is -c "SELECT * FROM employees_employee;"
    ```
 
-## Скриншоты (лабораторная №1)
-
-Модели в admin panel — приложение «Сотрудники» зарегистрировано:
-
-![Список моделей в admin panel](docs/lab1/02-admin-models.png)
-
-Три записи, добавленные через форму админки:
-
-![Список сотрудников в admin panel](docs/lab1/03-admin-employees.png)
 
 ## Структура
 
